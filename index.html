@@ -732,6 +732,31 @@
         }
 
         :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+
+        /* ---------- All headings: italic serif ---------- */
+        .display, .h2, .card h3, .skill-row h3, .t-title, .brand {
+            font-family: var(--serif);
+            font-style: italic;
+            font-weight: 400;
+        }
+        .t-title { font-size: 30px; line-height: 1.15; letter-spacing: -0.005em; }
+        .t-org { margin-top: 6px; }
+
+        /* ---------- Serif body text (Instrument Serif) ---------- */
+        .hero-sub, .about-copy p, .section-head p, .t-list li, .t-org, .t-extra p, .card p, .contact p.lead {
+            font-family: var(--serif);
+            letter-spacing: 0.005em;
+        }
+        .hero-sub { font-size: clamp(21px, 2vw, 26px); line-height: 1.4; max-width: 520px; }
+        .about-copy p { font-size: 21px; line-height: 1.5; }
+        .about-copy p:first-child { font-size: 27px; line-height: 1.4; }
+        .section-head p { font-size: 21px; }
+        .t-org { font-size: 18px; }
+        .t-list li { font-size: 19.5px; line-height: 1.45; }
+        .t-list li::before { top: 14px; }
+        .t-extra p { font-size: 19px; line-height: 1.5; }
+        .card p { font-size: 18.5px; line-height: 1.45; }
+        .contact p.lead { font-size: 22px; line-height: 1.45; }
     </style>
 </head>
 
